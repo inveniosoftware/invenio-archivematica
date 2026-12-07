@@ -7,15 +7,6 @@
  Invenio-Archivematica
 =======================
 
-.. image:: https://img.shields.io/travis/inveniosoftware/invenio-archivematica.svg
-        :target: https://travis-ci.org/inveniosoftware/invenio-archivematica
-
-.. image:: https://img.shields.io/coveralls/inveniosoftware/invenio-archivematica.svg
-        :target: https://coveralls.io/r/inveniosoftware/invenio-archivematica
-
-.. image:: https://img.shields.io/pypi/v/invenio-archivematica.svg
-        :target: https://pypi.org/pypi/invenio-archivematica
-
 Invenio 3 module to connect Invenio to Archivematica
 
 *This is an experimental developer preview release.*
